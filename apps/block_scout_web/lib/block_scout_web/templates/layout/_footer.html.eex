@@ -1,0 +1,225 @@
+<% list_menu = get_list_menu("footer") %>
+<footer class="footer">
+  <div class="footer-body container">
+    <div class="footer-social-container">
+      <div class="footer-social-link mr-auto">
+        <a href="https://www.facebook.com/5daxExchange" rel="noreferrer" target="_blank" class="footer-social-icon" title='<%= gettext("Facebook") %>'>
+          <svg width="6" height="13" viewBox="0 0 6 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1.35849 13H3.96226V6.44348H5.77358L5.9434 4.23913H3.96226C3.96226 4.23913 3.96226 3.3913 3.96226 2.99565C3.96226 2.48696 4.07547 2.26087 4.58491 2.26087C4.98113 2.26087 6 2.26087 6 2.26087V0C6 0 4.5283 0 4.18868 0C2.26415 0 1.35849 0.847826 1.35849 2.48696C1.35849 3.9 1.35849 4.23913 1.35849 4.23913H0V6.44348H1.35849V13Z" fill="#20232C"/>
+          </svg>
+        </a>
+        <!-- <a href="<%= Application.get_env(:block_scout_web, :footer)[:github_link] %>" rel="noreferrer" target="_blank" class="footer-social-icon" title='<%= gettext("Github") %>'>
+          <div class="footer-social-icon-container fontawesome-icon github"></div>
+        </a> -->
+        <a href="https://twitter.com/5dax_exchange" rel="noreferrer" target="_blank" class="footer-social-icon" title='<%= gettext("Twitter") %>'>
+          <svg width="15" height="11" viewBox="0 0 15 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 9.73333C1.33005 10.5333 2.95567 11 4.72906 11C10.4187 11 13.67 6.66667 13.4483 2.73333C14.0394 2.33333 14.5567 1.86667 15 1.33333C14.4828 1.53333 13.8916 1.73333 13.2266 1.8C13.8916 1.46667 14.335 0.933333 14.5567 0.266667C13.9655 0.6 13.3005 0.8 12.6355 0.933333C12.0443 0.333333 11.2315 0 10.3448 0C8.42365 0 6.94581 1.66667 7.38916 3.4C4.80296 3.26667 2.58621 2.2 1.03448 0.533333C0.221675 1.73333 0.591133 3.4 1.99507 4.2C1.47783 4.2 1.03448 4.06667 0.591133 3.86667C0.591133 5.13333 1.55172 6.33333 3.02956 6.6C2.58621 6.73333 2.14286 6.73333 1.62562 6.66667C1.99507 7.8 3.17734 8.6 4.50739 8.6C3.25123 9.53333 1.62562 9.93333 0 9.73333Z" fill="#20232C"/>
+            </svg>
+        </a>
+        <a href="https://www.linkedin.com/company/5dax-exchange" rel="noreferrer" target="_blank" class="footer-social-icon" title='<%= gettext("Linkedin") %>'>
+          <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="16" height="16" viewBox="0 0 256 256" xml:space="preserve">
+          <g style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: none; fill-rule: nonzero; opacity: 1;" transform="translate(1.4065934065934016 1.4065934065934016) scale(2.81 2.81)">
+            <path d="M 1.48 29.91 h 18.657 v 60.01 H 1.48 V 29.91 z M 10.809 0.08 c 5.963 0 10.809 4.846 10.809 10.819 c 0 5.967 -4.846 10.813 -10.809 10.813 C 4.832 21.712 0 16.866 0 10.899 C 0 4.926 4.832 0.08 10.809 0.08" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(32,35,44); fill-rule: nonzero; opacity: 1;" transform=" matrix(1 0 0 1 0 0) " stroke-linecap="round"></path>
+            <path d="M 31.835 29.91 h 17.89 v 8.206 h 0.255 c 2.49 -4.72 8.576 -9.692 17.647 -9.692 C 86.514 28.424 90 40.849 90 57.007 V 89.92 H 71.357 V 60.737 c 0 -6.961 -0.121 -15.912 -9.692 -15.912 c -9.706 0 -11.187 7.587 -11.187 15.412 V 89.92 H 31.835 V 29.91 z" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(32,35,44); fill-rule: nonzero; opacity: 1;" transform=" matrix(1 0 0 1 0 0) " stroke-linecap="round"></path>
+          </g>
+          </svg>
+        </a>
+        <a href="https://t.me/fivedax_exchange_news" rel="noreferrer" target="_blank" class="footer-social-icon" title='<%= gettext("Telegram") %>'>
+          <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="16" height="16" viewBox="0 0 256 256" xml:space="preserve">
+          <g style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: none; fill-rule: nonzero; opacity: 1;" transform="translate(1.4065934065934016 1.4065934065934016) scale(2.81 2.81)" >
+            <path d="M 83.924 7.756 L 4.202 38.496 c -5.442 2.183 -5.409 5.219 -0.992 6.571 l 20.455 6.385 l 7.035 23.153 c 0.925 2.553 0.469 3.566 3.151 3.566 c 2.069 0 2.983 -0.946 4.138 -2.069 l 9.941 -9.666 l 20.681 15.28 c 3.806 2.1 6.553 1.012 7.501 -3.533 l 13.577 -63.978 C 91.079 8.631 87.565 6.103 83.924 7.756 z" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(32,35,44); fill-rule: nonzero; opacity: 1;" transform=" matrix(1 0 0 1 0 0) " stroke-linecap="round" />
+            <path d="M 33.942 72.016 l -6.747 -22.204 L 79.13 19.002 L 40.751 56.789 L 33.942 72.016 z" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1;" transform=" matrix(1 0 0 1 0 0) " stroke-linecap="round" />
+          </g>
+          </svg>
+        </a>
+      </div>
+      <a href="#" class="btn-back-to-top" id="btn_back_to_top">
+        <svg width="12" height="15" viewBox="0 0 12 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M1 9L6 4L11 9" stroke="#20232C"/>
+          <path d="M6 15V4.5" stroke="#20232C"/>
+          <path d="M0 1H12" stroke="#20232C"/>
+        </svg>
+        <%= gettext("Back to Top") %>
+      </a>
+    </div>
+    <!-- Logo -->
+    <div class="row footer-logo-row">
+      <div class="col-lg-4">
+        <%= link to: webapp_url(@conn), class: "footer-brand" do %>
+          <%= if logo_footer() do %>
+            <img class="footer-logo" src="<%= static_path(@conn, logo_footer()) %>" alt="<%= subnetwork_title() %>" />
+          <% end %>
+          <%= if logo_text() do %>
+            <span class="logo-text in-footer <%= unless logo_footer(), do: "no-logo" %>"> <%= logo_text() %> </span>
+          <% end %>
+        <% end %>
+        <h3 class="footer-info-text font-20"><%= gettext("Powered by 5DAX SmartChain") %></h3>
+        <p class="footer-info-text"><%= gettext("5DAX SmartChain is a Block Explorer and Analytics Platform for FDX, a decentralized smart contracts platform.") %></p>
+      </div>
+      <div class="col-lg-8">
+        <div class="row">
+          <%= if list_menu != [] and list_menu != nil do %>
+            <% last_child = Enum.take(list_menu, -1) %>
+            <%= Enum.map(list_menu, fn menu -> %>
+              <%= if menu.list_child != nil do %>
+                <div class="col-md-4">
+                  <h4 class="footer-list-title"><%= menu.title %></h4>
+                  <ul class="footer-list-link">
+                    <%= Enum.map(menu.list_child, fn x -> %>
+                      <li><a href="<%= x.link %>" target="_blank"><%= x.title %></a></li>
+                    <% end) %>
+                    <%= Enum.map(last_child, fn x -> %>
+                      <%= if x.id == menu.id do %>
+                        <%= render BlockScoutWeb.LayoutView, "_add_chain_to_mm.html" %>
+                      <% end %>
+                    <% end) %>
+                  </ul>
+                </div>
+              <% else %>
+                <div class="col-md-4">
+                  <h4 class="footer-list-title">
+                    <%= if menu.link != nil do %>
+                      <a href="<%= menu.link %>"><%= menu.title %></a>
+                    <% else %>
+                      <%= menu.title %>
+                    <% end %>
+                  </h4>
+                  <%= Enum.map(last_child, fn x -> %>
+                    <%= if x.id == menu.id do %>
+                      <ul class="footer-list-link">
+                        <%= render BlockScoutWeb.LayoutView, "_add_chain_to_mm.html" %>
+                      </ul>
+                    <% end %>
+                  <% end) %>
+                </div>
+              <% end %>
+            <% end) %>
+          <% else %>
+          <div class="col-md-4">
+            <h4 class="footer-list-title"><%= gettext("Products & Services") %></h4>
+            <ul class="footer-list-link">
+              <%= render BlockScoutWeb.LayoutView, "_add_chain_to_mm.html" %>
+            </ul>
+          </div>
+          <% end %>
+          <!-- <div class="col-md-4">
+            <h4 class="footer-list-title"><%= gettext("Company") %></h4>
+            <ul class="footer-list-link">
+              <li><a href="https://besceco.finance" target="_blank"><%= gettext("About Us") %></a></li>
+              <li><a href="#"><%= gettext("Brand Assets") %></a></li>
+              <li><a href="https://t.me/bescsupport" target="_blank"><%= gettext("Email Support") %></a></li>
+              <li><a href="https://t.me/bescsupport" target="_blank"><%= gettext("Careers") %></a></li>
+              <li><a href="#"><%= gettext("Terms of Service") %></a></li>
+              <li><a href="#"><%= gettext("Bug Bounty") %></a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h4 class="footer-list-title"><%= gettext("Community") %></h4>
+            <ul class="footer-list-link">
+              <li><a href="https://bescscan.io/api-docs" target="_blank"><%= gettext("API Data") %></a></li>
+              <li><a href="https://t.me/bescsupport" target="_blank"><%= gettext("Knowledge Base") %></a></li>
+              <li><a href="https://status.bescscan.io" target="_blank"><%= gettext("Network Status") %></a></li>
+              <li><a href="#"><%= gettext("Newsletters") %></a></li>
+              <li><a href="#"><%= gettext("Disqus Comments") %></a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h4 class="footer-list-title"><%= gettext("Products & Services") %></h4>
+            <ul class="footer-list-link">
+              <li><a href="https://t.me/bescsupport" target="_blank"><%= gettext("Contact us for banners") %></a></li>
+              <li><a href="#"><%= gettext("Explorer-as-a Service (EaaS)") %></a></li>
+              <li><a href="#"><%= gettext("API Plans") %></a></li>
+              <li><a href="#"><%= gettext("Priority Support") %></a></li>
+              <li><a href="#"><%= gettext("Blockscan") %></a></li>
+              <li><a href="#"><%= gettext("Blockscan Chat") %></a></li>
+              <%= render BlockScoutWeb.LayoutView, "_add_chain_to_mm.html" %>
+            </ul>
+          </div> -->
+        </div>
+      </div>
+    </div>
+    <div class="copyright-container">
+      <div class="text-copyright mr-auto"><%= gettext("5DAX SmartChain © 2023") %></div>
+      <div class="text-donate">
+        
+      </div>
+    </div>
+
+    <!-- <% other_explorers = other_explorers() %>
+    <% col_size = if Enum.empty?(other_explorers), do: 3, else: 2 %>
+
+    <div class="row">
+      <div class="col-xs-12 col-lg-3">
+        <div class="footer-social-icons">
+          <a href="<%= Application.get_env(:block_scout_web, :footer)[:github_link] %>" rel="noreferrer" target="_blank" class="footer-social-icon" title='<%= gettext("Github") %>'>
+            <div class="footer-social-icon-container fontawesome-icon github"></div>
+          </a>
+          <a href="https://www.twitter.com/blockscoutcom/" rel="noreferrer" target="_blank" class="footer-social-icon" title='<%= gettext("Twitter") %>'>
+            <div class="footer-social-icon-container fontawesome-icon twitter"></div>
+          </a>
+          <a href="https://t.me/poa_network" rel="noreferrer" target="_blank" class="footer-social-icon" title='<%= gettext("Telegram") %>'>
+            <div class="footer-social-icon-container fontawesome-icon telegram"></div>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-xs-12 col-md-4 col-lg-<%= col_size %> footer-list">
+        <h3>BlockScout</h3>
+        <ul>
+          <li><a href="<%= issue_link(@conn) %>" rel="noreferrer" class="footer-link" target="_blank"><%= gettext("Submit an Issue") %></a></li>
+          <li><a href="<%= Application.get_env(:block_scout_web, :footer)[:github_link] %>" rel="noreferrer" class="footer-link"><%= gettext("Contribute") %></a></li>
+          <li><a href="<%= Application.get_env(:block_scout_web, :footer)[:chat_link] %>" rel="noreferrer" class="footer-link"><%= gettext("Chat (#blockscout)") %></a></li>
+          <%= if Application.get_env(:block_scout_web, :footer)[:enable_forum_link] do %>
+            <li><a href="<%= Application.get_env(:block_scout_web, :footer)[:forum_link] %>" rel="noreferrer" class="footer-link"><%= gettext("Forum") %></a></li>
+          <% end %>
+          <%= render BlockScoutWeb.LayoutView, "_add_chain_to_mm.html" %>
+        </ul>
+      </div>
+      <% main_nets = main_nets(other_networks()) %>
+
+      <%= unless Enum.empty?(main_nets) do %>
+        <div class="col-xs-12 col-md-4 col-lg-<%= col_size %> footer-list">
+          <h3><%= gettext("Main Networks") %></h3>
+          <ul>
+            <%= for %{title: title, url: url} <- main_nets do %>
+              <li><a href="<%= url %>" rel="norefferer" class="footer-link"> <%= title %> </a></li>
+            <% end %>
+          </ul>
+        </div>
+      <% end %>
+
+      <% test_nets = test_nets(other_networks()) %>
+
+      <%= unless Enum.empty?(test_nets) do %>
+        <div class="col-xs-12 col-md-4 col-lg-<%= col_size %> footer-list">
+          <h3><%= gettext("Test Networks") %></h3>
+          <ul>
+            <%= for %{title: title, url: url} <- test_nets do %>
+              <li><a href="<%= url %>" rel="noreferrer" class="footer-link"> <%= title %> </a></li>
+            <% end %>
+          </ul>
+        </div>
+      <% end %>
+
+      <%= unless Enum.empty?(other_explorers) do %>
+        <div class="col-xs-12 col-md-4 col-lg-<%= col_size %> footer-list">
+          <h3><%= gettext("Other Explorers") %></h3>
+          <ul>
+            <%= for {name, url} <- other_explorers do %>
+              <li><a href="<%= url %>" rel="noreferrer" class="footer-link"> <%= name %> </a></li>
+            <% end %>
+          </ul>
+        </div>
+      <% end %>
+    </div>
+
+    <% version = version() %>
+
+    <%= unless ignore_version?(version) do %>
+      <% release_link = release_link(version) %>
+      <div>
+        <%= gettext("Version") %>: <%= release_link %>
+      </div>
+    <% end %> -->
+  </div>
+</footer>
